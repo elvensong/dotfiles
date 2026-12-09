@@ -1,0 +1,17 @@
+{
+  "dark": false,
+  "background": "#fafafa",
+  "foreground": "#383a42",
+  "primary": "#0184bc",
+  "accent": "#4078f2",
+  "positive": "#50a14f",
+  "negative": "#e45649",
+  "warning": "#c18401",
+  "border": "#e5e5e5",
+  "hover": "#f0f0f0",
+  "focus": "#a0a0a0",
+  "selected": "#e5e5e5",
+  "textDisabled": "#a0a0a0",
+  "surface": "#ffffff",
+  "shadow": "#d0d0d0"
+}

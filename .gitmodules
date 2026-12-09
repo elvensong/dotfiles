@@ -1,0 +1,3 @@
+[submodule "quickshell"]
+	path = quickshell
+	url = git@github.com:elvensong/quickshell.git

@@ -1,0 +1,9 @@
+[Unit]
+Description=Keep graphical-session.target active for Hyprland
+Wants=graphical-session.target
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/sleep infinity
+Slice=session.slice
